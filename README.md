@@ -1,14 +1,18 @@
-Markdown
-
 \## Features
 
 
 
 \* \*\*Compact Footprint:\*\* Fits up to 4 standard 12 oz (355 ml) aluminum cans.
 
+
+
 \* \*\*Efficient Thermoelectric Cooling:\*\* Uses a Peltier module to drop internal temperatures up to 20°C (36°F) below ambient room temperature.
 
+
+
 \* \*\*Quiet Thermal Management:\*\* PWM-controlled fans balance thermal performance and low noise levels for desk placement.
+
+
 
 \* \*\*Custom Enclosure:\*\* Fully 3D-printable outer frame with integrated thermal insulation layers.
 
