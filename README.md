@@ -54,11 +54,11 @@ A custom-built, compact thermoelectric mini fridge designed to keep beverages an
 
 \* M3 \& M4 Machine Screws, Nuts, and Washers
 
-\* Custom 3D Printed Outer Shell PLA+
+\* Custom 3D Printed Outer Shell (PLA+)
+
+
 
 \---
-
-
 
 
 
