@@ -34,6 +34,8 @@ A custom-built, compact thermoelectric mini fridge designed to keep beverages an
 
 \### Hardware \& Electronics
 
+
+
 \* 1× Peltier Module TEC1-12706
 
 \* 1× CPU Air Cooler / Large Aluminum Heatsink (Hot Side)
@@ -50,15 +52,11 @@ A custom-built, compact thermoelectric mini fridge designed to keep beverages an
 
 \### Structural \& Insulation
 
+
+
 \* XPS Foam Insulation Board (3/4 inch thick)
 
 \* M3 \& M4 Machine Screws, Nuts, and Washers
 
 \* Custom 3D Printed Outer Shell (PLA+)
-
-
-
-\---
-
-
 
