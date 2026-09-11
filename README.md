@@ -1,4 +1,6 @@
-\# Custom DIY Mini Fridge
+
+
+\# Custom Mini Fridge
 
 
 
@@ -7,8 +9,6 @@ A custom-built, compact thermoelectric mini fridge designed to keep beverages an
 
 
 \---
-
-
 
 
 
