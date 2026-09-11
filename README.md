@@ -1,16 +1,4 @@
-
-
-\# Custom Mini Fridge
-
-
-
-A custom-built, compact thermoelectric mini fridge designed to keep beverages and snacks cold right at your desk. Built using a Peltier module, standard hardware components, and custom 3D-printed enclosure parts.
-
-
-
-\---
-
-
+Markdown
 
 \## Features
 
